@@ -6,7 +6,7 @@
 #   below — it updates the header and footer on EVERY page at once.
 # ============================================================
 
-title: "Workplace Mental Health"
+title: "WorkFit: Workplace Mental Health"
 tagline: "Operational solutions to people problems."
 description: "Proactive, confidential, preventative mental-health support that safeguards your team's productivity, safety, and engagement."
 author: "Rob Maisey"
@@ -31,14 +31,14 @@ nav:
     url: "/"
   - title: "WorkFit"
     url: "/workfit/"
-  - title: "Coaching"
-    url: "/coaching/"
   - title: "Pricing"
     url: "/pricing/"
-  - title: "Tools"
-    url: "/tools/"
   - title: "About"
     url: "/about/"
+  - title: "Tools"
+    url: "/tools/"
+  - title: "Coaching"
+    url: "/coaching/"
   - title: "Contact"
     url: "/contact/"
 
