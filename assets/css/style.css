@@ -127,7 +127,7 @@ p  { margin: 0 0 1rem; }
   color: #fff;
   padding: 96px 0;
 }
-.hero h1 { color: #fff; max-width: 16ch; }
+.hero h1 { color: #fff; max-width: 24ch; text-wrap: balance; }
 .hero p { font-size: 1.3rem; color: #c7cdf2; max-width: 48ch; margin-bottom: 2rem; }
 .hero .btn-row { display: flex; gap: 14px; flex-wrap: wrap; }
 
